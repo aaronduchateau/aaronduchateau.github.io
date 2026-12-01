@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BlogBlocks } from "@/components/blog/BlogBlocks";
+import { BlogVideo } from "@/components/blog/BlogVideo";
 import { BlogCategoryNav } from "@/components/blog/BlogCategoryNav";
 import { BlogBody } from "@/components/blog/BlogBody";
 import { BlogByline } from "@/components/blog/BlogByline";
@@ -50,6 +51,17 @@ export function BlogPostView({ post }: { post: BlogPost }) {
                 referrerPolicy="strict-origin-when-cross-origin"
               />
             </div>
+          ) : post.videoSrc ? (
+            <figure className="mt-8">
+              <div className="theme-radius-media overflow-hidden bg-black">
+                <BlogVideo src={post.videoSrc} poster={post.videoPoster} label={post.title} />
+              </div>
+            </figure>
+          ) : null}
+          {post.pullQuote ? (
+            <blockquote className="mt-8 border-l-2 border-accent-400/70 pl-4 font-display text-2xl leading-snug text-white sm:text-3xl">
+              {post.pullQuote}
+            </blockquote>
           ) : null}
           <div className="mt-8">
             {post.blocks.length > 0 ? <BlogBlocks blocks={post.blocks} /> : <BlogBody source={post.body} />}

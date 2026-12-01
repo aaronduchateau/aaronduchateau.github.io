@@ -1,6 +1,9 @@
 import type { ReactNode } from "react";
 
-type Block = { type: "p"; text: string } | { type: "quote"; text: string };
+type Block =
+  | { type: "p"; text: string }
+  | { type: "quote"; text: string }
+  | { type: "ul"; items: string[] };
 
 /** Paragraphs, `> quote` blocks, `**bold**`, and `[label](https://…)` links. */
 function parseBlogBody(source: string): Block[] {
@@ -12,6 +15,16 @@ function parseBlogBody(source: string): Block[] {
     const line = lines[i] ?? "";
     if (!line.trim()) {
       i += 1;
+      continue;
+    }
+
+    if (line.trim().startsWith("- ")) {
+      const items: string[] = [];
+      while (i < lines.length && (lines[i] ?? "").trim().startsWith("- ")) {
+        items.push((lines[i] ?? "").trim().replace(/^- /, "").trim());
+        i += 1;
+      }
+      blocks.push({ type: "ul", items });
       continue;
     }
 
@@ -88,7 +101,15 @@ export function BlogBody({ source }: { source: string }) {
   return (
     <div className="space-y-6 text-base leading-relaxed text-surface-200">
       {blocks.map((block, index) =>
-        block.type === "quote" ? (
+        block.type === "ul" ? (
+          <ul key={index} className="list-disc space-y-2 pl-5">
+            {block.items.map((item) => (
+              <li key={item}>
+                <BlogInline text={item} />
+              </li>
+            ))}
+          </ul>
+        ) : block.type === "quote" ? (
           <blockquote
             key={index}
             className="border-l-2 border-accent-400/70 pl-4 text-surface-100"

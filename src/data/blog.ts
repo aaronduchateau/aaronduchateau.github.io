@@ -13,6 +13,8 @@ import { BLOG_PATH } from "@/lib/routes";
  * `titleImage` is optional. Omit it, or set it to null, when a post has no title photo.
  * `youtubeId` is optional. When set, the post embeds that video. With no title photo, the
  * index card and the share image use the video thumbnail.
+ * `videoSrc` is optional. When set, the post plays that file directly (used when the
+ * source is not a YouTube id). `videoPoster` is the still shown before playback.
  * Author name, date, and author portrait render on every post.
  * A thesis ends with the shared human / entertainment note.
  */
@@ -58,10 +60,15 @@ export type BlogPost = {
   blocks: BlogBlock[];
   /** Theses get the shared human / entertainment close. */
   thesis: boolean;
+  /** Large quote shown under the video and above the article. */
+  pullQuote: string | null;
   /** Optional links shown under a small "References and Resources" label. */
   references: BlogReference[];
   /** YouTube video id, when the post’s main media is a video. */
   youtubeId: string | null;
+  /** Direct video file, when the source is not a YouTube id. */
+  videoSrc: string | null;
+  videoPoster: string | null;
 };
 
 type RawFile = {
@@ -74,6 +81,7 @@ type RawFile = {
     description: string;
     document?: string | null;
     thesis?: boolean;
+    pullQuote?: string | null;
     titleImage?: string | null;
     titleImageAlt?: string;
     titleImageWidth?: number;
@@ -81,6 +89,8 @@ type RawFile = {
     body?: string;
     references?: Array<{ label?: string; href?: string }> | null;
     youtubeId?: string | null;
+    videoSrc?: string | null;
+    videoPoster?: string | null;
   }>;
 };
 
@@ -234,6 +244,17 @@ function loadBlog(file: RawFile): { author: BlogAuthor; posts: BlogPost[] } {
     if (youtubeId) {
       assert(YOUTUBE_ID_RE.test(youtubeId), `${where} youtubeId must be an 11-character YouTube id`);
     }
+    const videoSrc = post.videoSrc?.trim() ? post.videoSrc.trim() : null;
+    if (videoSrc) {
+      assert(/^https:\/\//.test(videoSrc), `${where} videoSrc must be an https URL`);
+    }
+    const videoPoster = post.videoPoster?.trim() ? post.videoPoster.trim() : null;
+    if (videoPoster) {
+      assert(/^https:\/\//.test(videoPoster), `${where} videoPoster must be an https URL`);
+    }
+    assert(!(youtubeId && videoSrc), `${where} cannot set both youtubeId and videoSrc`);
+
+    const pullQuote = post.pullQuote?.trim() ? post.pullQuote.trim() : null;
 
     const references = (post.references ?? []).map((item, refIndex) => {
       const label = item.label?.trim() ?? "";
@@ -260,8 +281,11 @@ function loadBlog(file: RawFile): { author: BlogAuthor; posts: BlogPost[] } {
       body,
       blocks,
       thesis: post.thesis === true,
+      pullQuote,
       references,
       youtubeId,
+      videoSrc,
+      videoPoster,
     } satisfies BlogPost;
   });
 
