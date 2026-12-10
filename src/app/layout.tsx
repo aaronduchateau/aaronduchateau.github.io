@@ -24,6 +24,7 @@ import {
 } from "@/lib/fonts";
 import { ActivityProvider } from "@/activity/ActivityProvider";
 import { AdaGuyExplainerHost } from "@/components/AdaGuyExplainerHost";
+import { MuffinAdaHost } from "@/components/MuffinAdaHost";
 import { ThemeProvider } from "@/theme/ThemeProvider";
 
 const defaultShareImage = "/photos/Aaron_DuChateau_hero-video-poster.png";
@@ -107,6 +108,7 @@ export default function RootLayout({
         <ThemeProvider>
           <ActivityProvider>
             <AdaGuyExplainerHost />
+            <MuffinAdaHost />
             {children}
           </ActivityProvider>
         </ThemeProvider>
