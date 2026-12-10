@@ -6,6 +6,7 @@ import { Button, ModalFrame } from "@/components/ui";
 import { adaGuyThemeNote } from "@/data/content";
 import { useModalAccessibility } from "@/hooks/useModalAccessibility";
 import { ADA_GUY_EXPLAINER_EVENT } from "@/lib/adaGuyExplainer";
+import { openMuffinAdaDrawer } from "@/components/MuffinAdaHost";
 import { playBoundNavClick } from "@/theme/sounds";
 
 /**
@@ -28,6 +29,11 @@ export function AdaGuyExplainerHost() {
   const close = () => {
     playBoundNavClick();
     setOpen(false);
+  };
+
+  const launchTool = () => {
+    close();
+    window.setTimeout(openMuffinAdaDrawer, 50);
   };
 
   useModalAccessibility(open, dialogRef, close);
@@ -61,9 +67,19 @@ export function AdaGuyExplainerHost() {
 
       <blockquote className="theme-ada-note-quote">{note.quote}</blockquote>
 
-      <div className="mt-6 flex justify-end">
-        <Button role="primary" size="sm" onClick={close}>
-          Got it
+      <p className="mt-4 text-sm font-medium leading-relaxed text-surface-100">{note.rescanNote}</p>
+
+      <div className="mt-6 grid grid-cols-2 gap-3">
+        <Button role="ghost" size="md" className="w-full whitespace-normal text-center leading-tight" onClick={close}>
+          View theme normally
+        </Button>
+        <Button
+          role="primary"
+          size="md"
+          className="w-full whitespace-normal text-center leading-tight"
+          onClick={launchTool}
+        >
+          Launch the tool
         </Button>
       </div>
     </ModalFrame>

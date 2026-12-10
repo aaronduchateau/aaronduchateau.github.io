@@ -10,4 +10,6 @@ export type SimpleNoteModal = {
   featuredHeading: string;
   featuredBody: string;
   quote: string;
+  /** What changes if you switch themes and scan again. */
+  rescanNote: string;
 };

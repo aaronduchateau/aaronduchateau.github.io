@@ -1104,6 +1104,14 @@ Agents follow the same shape via \`.cursor/rules/ada-perfection-log.mdc\`.
 
 # Revision steps
 
+## 2026-12-09 — ADA Guy note was a long essay with only “Got it”
+
+### ADA refinement issue
+Choosing ADA Guy opened a long note and a single dismiss. There was no way to leave into the paper-and-ink page, or to open the live lab from that choice. The copy also never said that a new theme plus a rescan scores differently.
+
+### ADA refinement action
+\`adaGuyThemeNote\` is shorter and keeps the same premise. The note ends in two half-width actions: **View theme normally** closes it; **Launch the tool** closes it and clicks the MuffinADA edge button so the drawer opens. The note says a new theme and a rescan will not score the same.
+
 ## 2026-11-22 — Portfolio Power attention pulse must stay paper and ink
 
 ### ADA refinement issue
@@ -2714,13 +2722,15 @@ export const adaGuyThemeNote: SimpleNoteModal = {
   eyebrow: "ADA Guy",
   title: "Why this look exists",
   intro:
-    "I understand that separate is not equal. I still needed a high-contrast, simple baseline I could train a future product against — paper and ink, not a second-class “accessible” fork of the rest of this site.",
+    "I understand that separate is not equal. I still needed paper and ink — a high-contrast baseline to train against, not a second-class “accessible” fork of the rest of this site.",
   intent:
-    "Solving every ADA quirk is not the intention of this theme. ADA Guy is a measurable contrast element against the other looks: when chrome, color, and motion fall away, what still reads? That gap is the seed for a future interactive demo I have in mind.",
+    "Solving every ADA quirk is not the point. When chrome, color, and motion fall away, what still reads?",
   featuredHeading: "Muffin ADA",
   featuredBody:
-    "Muffin ADA is the proving ground I want to build next — not a PDF checklist, a live lab. You drop any theme on this roster onto a muffin tin of simultaneous trials. Each cup is its own oven: contrast that lights up in real time, focus order that walks the page like a ghost, motion that has to freeze when it should, reading order that refuses to hide behind decoration. ADA Guy sits in the center cup as the control. Every other look has to survive the same heat. Over-instrumented on purpose. A training opponent, not a participation trophy.",
+    "A live lab, not a PDF checklist. Contrast, focus, motion, and reading order — each one its own trial. ADA Guy sits in the center as the control. Every other look has to take the same heat.",
   quote: "It's called muffin ADA because it is 'over the top'.",
+  rescanNote:
+    "Pick a new theme and rescan this page. The results will not match, because the look changed.",
 };
 
 export const gallery = [

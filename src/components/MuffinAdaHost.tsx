@@ -4,10 +4,10 @@ import { useEffect } from "react";
 import { isComponentPreviewPath } from "@/lib/routes";
 
 /**
- * Compiled IIFE from MuffinADA `accessibility-auditor/dist` (2026-11-25).
+ * Compiled IIFE from MuffinADA `accessibility-auditor/dist`.
  * Refresh by copying that file over `public/muffin-ada/accessibility-auditor.js`.
  */
-const AUDITOR_SRC = "/muffin-ada/accessibility-auditor.js";
+const AUDITOR_SRC = "/muffin-ada/accessibility-auditor.js?v=20261209-contrast";
 
 declare global {
   interface Window {
@@ -34,6 +34,35 @@ function mountAuditor(): void {
   el.setAttribute("standard", "wcag22aa");
   el.setAttribute("ignore", "accessibility-auditor");
   document.body.appendChild(el);
+}
+
+function clickOpenMuffinAda(): boolean {
+  const host = document.querySelector("accessibility-auditor");
+  const root = host?.shadowRoot;
+  if (!root) return false;
+  const drawer = root.querySelector(".aa-drawer");
+  if (drawer?.getAttribute("data-open") === "true") return true;
+  const fab = root.querySelector<HTMLButtonElement>(".aa-fab");
+  if (!fab) return false;
+  fab.click();
+  return true;
+}
+
+/** Open the drawer the same way the edge button does: a click on that control. */
+export function openMuffinAdaDrawer(): void {
+  const started = performance.now();
+  const tick = () => {
+    if (clickOpenMuffinAda()) return;
+    if (performance.now() - started > 4000) return;
+    window.requestAnimationFrame(tick);
+  };
+
+  const script = document.querySelector('script[data-muffin-ada="auditor"]');
+  if (script && !customElements.get("accessibility-auditor")) {
+    script.addEventListener("load", () => queueMicrotask(tick), { once: true });
+    return;
+  }
+  tick();
 }
 
 /**
