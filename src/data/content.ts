@@ -2058,6 +2058,17 @@ Why—in product/engineering terms (constraints, consistency, platform limits). 
 
 # Decision log
 
+## 2026-12-26 — Theme fonts ship with the site
+
+### Category
+Performance
+
+### Decision
+**Shipped:** The faces loaded from \`src/lib/fonts.ts\` are local \`woff2\` files under \`src/fonts/\`. The production build no longer downloads those families from Google Fonts.
+
+### Reason
+\`next/font/google\` fetches font files during \`next build\`. A failed fetch from \`fonts.gstatic.com\` made the GitHub Pages build crash, even though the same commit built on a machine that could reach Google. Vendored files keep the static export independent of that download.
+
 ## 2026-12-26 — Blog theses can draw a line chart and offer the source PDF
 
 ### Category
