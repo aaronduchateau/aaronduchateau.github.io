@@ -8,6 +8,128 @@
   },
   "posts": [
     {
+      "title": "If the world is ending, who is the next Moderna unicorn?",
+      "slug": "if-the-world-is-ending-who-is-the-next-moderna-unicorn",
+      "category": "investing",
+      "date": "2026-12-26",
+      "description": "Which companies with a market cap under $1 billion have vaccines, treatments, adaptable platforms, or government relationships that could matter in a public-health emergency.",
+      "document": "finding-the-next-moderna",
+      "thesis": true,
+      "pdfSrc": "/blog/pdfs/small-cap-pandemic-response-investment-thesis.pdf",
+      "disclaimer": "This is speculation from a random guy with a dog. I am not a broker, a doctor, or an emergency planner. The dog is not either, although he has strong opinions about snacks. Nothing here is a recommendation to buy or sell anything. Read it for fun, check the sources yourself, and please do not take portfolio instructions from either of us.",
+      "pullQuote": "Which companies with a market cap under $1 billion have credible vaccines, treatments, adaptable platforms, or government relationships that could become more valuable during a public-health emergency?",
+      "references": [
+        {
+          "label": "SEC — Moderna price history cited in the brief",
+          "href": "https://www.sec.gov/Archives/edgar/data/1419828/000156459021057502/gs-424b2.htm"
+        },
+        {
+          "label": "WHO — China MERS report",
+          "href": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+        },
+        {
+          "label": "NIH — Regeneron MERS trial",
+          "href": "https://www.nih.gov/news-events/news-releases/monoclonal-antibodies-against-mers-coronavirus-show-promise-phase-1-nih-sponsored-trial"
+        },
+        {
+          "label": "BARDA — nine priority threats",
+          "href": "https://www.medicalcountermeasures.gov/newsroom/stories/preparing-for-the-unknown"
+        },
+        {
+          "label": "Moderna — 2020 BARDA funding",
+          "href": "https://irp.cdn-website.com/89dd0539/files/uploaded/1Q20-Earnings-Call_Master-May-7th_PDF.pdf#page=27"
+        },
+        {
+          "label": "Regeneron — 2021 sales",
+          "href": "https://www.sec.gov/Archives/edgar/data/872589/000093041322000787/c102797_def14a.htm"
+        },
+        {
+          "label": "Arcturus — BARDA award",
+          "href": "https://ir.arcturusrx.com/news-releases/news-release-details/arcturus-announces-632-million-award-us-government-support"
+        },
+        {
+          "label": "HHS — mRNA policy",
+          "href": "https://www.hhs.gov/press-room/hhs-winds-down-mrna-development-under-barda.html"
+        },
+        {
+          "label": "Arcturus — Meiji investment",
+          "href": "https://ir.arcturusrx.com/news-releases/news-release-details/arcturus-therapeutics-announces-50-million-investment-meiji"
+        },
+        {
+          "label": "Cocrystal — Q3 results",
+          "href": "https://www.cocrystalpharma.com/news/press-releases/detail/234/cocrystal-pharma-provides-business-update-and-reports-third"
+        },
+        {
+          "label": "Invivyd — Q3 results",
+          "href": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526462025/ivvd-ex99_1.htm"
+        },
+        {
+          "label": "Vaxart — Q3 results",
+          "href": "https://www.sec.gov/Archives/edgar/data/72444/000143774926035275/ex_1039446.htm"
+        },
+        {
+          "label": "CDC — wastewater",
+          "href": "https://www.cdc.gov/wastewater/respiratory-viruses/national.html"
+        },
+        {
+          "label": "SF Chronicle / WastewaterSCAN",
+          "href": "https://www.sfchronicle.com/health/article/covid-flu-rsv-tripledemic-22592632.php"
+        },
+        {
+          "label": "Newsweek — respiratory illness reports",
+          "href": "https://health.yahoo.com/conditions/infectious/flu/articles/americans-worry-mystery-virus-experts-125706902.html"
+        },
+        {
+          "label": "BARDA overview",
+          "href": "https://www.medicalcountermeasures.gov/BARDA"
+        },
+        {
+          "label": "HHS funding history",
+          "href": "https://aspr.hhs.gov/AboutASPR/BudgetandFunding/Documents/PHEMCE%20Multiyear%20Budget%202017-2021/phemce-myb-2017-21.pdf#page=20"
+        },
+        {
+          "label": "BARDA — partnering",
+          "href": "https://medicalcountermeasures.gov/barda/partnering"
+        },
+        {
+          "label": "Vaxart — 2024 initial award",
+          "href": "https://investors.vaxart.com/news-releases/news-release-details/vaxart-receives-barda-funded-project-nextgen-award-valued-453"
+        },
+        {
+          "label": "Vaxart — June 2026 modification",
+          "href": "https://investors.vaxart.com/news-releases/news-release-details/vaxart-announces-update-barda-funding-award-reflect-current"
+        },
+        {
+          "label": "Vaxart — November 2026 10-Q",
+          "href": "https://investors.vaxart.com/static-files/270ec64b-09a9-4fb7-8611-d31b8f7532c5"
+        },
+        {
+          "label": "Reuters — January Congress",
+          "href": "https://www.reuters.com/legal/legalindustry/house-democrats-hire-new-top-lawyer-take-trumps-abuse-power-2026-12-23/"
+        },
+        {
+          "label": "CDC — respiratory data",
+          "href": "https://www.cdc.gov/respiratory-viruses/data/"
+        },
+        {
+          "label": "CDC — FluView",
+          "href": "https://www.cdc.gov/fluview/surveillance/2026-week-49.html"
+        },
+        {
+          "label": "CDC — NoroSTAT",
+          "href": "https://www.cdc.gov/norovirus/php/reporting/norostat-data.html"
+        },
+        {
+          "label": "Boston Globe — mystery virus reports",
+          "href": "https://www.bostonglobe.com/2026/12/23/metro/mystery-virus-massachusetts-covid-flu/"
+        },
+        {
+          "label": "Vaxart — Medigen 8-K",
+          "href": "https://www.sec.gov/Archives/edgar/data/72444/000143774926039961/vxrt20261214_8k.htm"
+        }
+      ]
+    },
+    {
       "title": "Multiple forms of encryption come under scrutiny after AI advancements in the space",
       "slug": "multiple-forms-of-encryption-come-under-scrutiny-after-ai-advancements-in-the-space",
       "category": "technology",

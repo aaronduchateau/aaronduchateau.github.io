@@ -1,0 +1,357 @@
+{
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Moderna rose 434% in 2020, from $19.56 before COVID-19 to $104.47, then reached $484.47 in August 2021. That last price is up 2,377% from December 2019. The useful question is not whether that exact story repeats. It is which companies with a market cap under $1 billion already have vaccines, treatments, adaptable platforms, or government relationships that could matter if a public-health emergency shows up again."
+    },
+    {
+      "type": "callout",
+      "title": "The investment question",
+      "text": "Which companies with a market cap under $1 billion have credible vaccines, treatments, adaptable platforms, or government relationships that could become more valuable during a public-health emergency?"
+    },
+    {
+      "type": "figure",
+      "value": "+434%",
+      "label": "Moderna in 2020",
+      "note": "From $19.56 before COVID-19 to $104.47. By August 2021 the price was $484.47, up 2,377% from December 2019. The longer [price history](https://www.sec.gov/Archives/edgar/data/1419828/000156459021057502/gs-424b2.htm) is a filing, not a forecast."
+    },
+    {
+      "type": "chart",
+      "kind": "line",
+      "title": "Three published Moderna prices",
+      "note": "These are the three prices named in the brief: $19.56 before COVID-19, $104.47 after the 2020 rise, and $484.47 in August 2021. The line connects those points. It is not a daily chart, and it is not a prediction that another company follows the same path.",
+      "items": [
+        { "label": "Dec 2019", "value": 19.56, "display": "$19.56" },
+        { "label": "2020", "value": 104.47, "display": "$104.47" },
+        { "label": "Aug 2021", "value": 484.47, "display": "$484.47" }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How this brief is organized"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "The core thesis, and what would count as a candidate.",
+        "Emerging illnesses, surveillance, and outbreak signals.",
+        "Moderna and Regeneron as the historical comparisons.",
+        "The small-cap watchlist and the company profiles.",
+        "MERS as one case inside a broader emerging-disease search.",
+        "Government funding, the political transition, and what a reversal would require.",
+        "BARDA’s strategy for adaptable vaccines, antibodies, and antivirals.",
+        "Screening, the evidence that would disconfirm the idea, what to monitor, and the sources."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The thesis in brief"
+    },
+    {
+      "type": "p",
+      "text": "**The historical precedent.** Moderna received a BARDA award of up to $483 million in April 2020. Regeneron generated $5.83 billion in U.S. net product sales from its COVID antibody in 2021. Prevention and treatment can present separate commercial opportunities. Those figures describe what already happened. They do not say the next small company gets the same outcome."
+    },
+    {
+      "type": "p",
+      "text": "**From MERS to broader outbreak preparedness.** MERS was the catalyst for this research. WHO reported three cases in China on Dec. 20. COVID wastewater, seasonal influenza, norovirus, and unexplained flu-like illness reports are also relevant signals. They are distinct events, not evidence of one novel pathogen. The search is not limited to MERS."
+    },
+    {
+      "type": "p",
+      "text": "**The BARDA funding thesis.** The U.S. Biomedical Advanced Research and Development Authority supports emergency medical countermeasures. Its Oct. 16, 2026 strategy identifies nine viral threats for potential validation of adaptable platforms. The thesis favors investigating modular vaccine technology, including eligible mRNA platforms, monoclonal antibodies, direct antivirals, and oral delivery systems. A company could have multiple independently funded products for prevention or treatment, rather than a single disease bet."
+    },
+    {
+      "type": "p",
+      "text": "**Policy and financial discipline.** Incoming Democratic congressional majorities could change budgets and oversight. The executive branch remains Republican. Track actual awards, eligibility, clinical data, cash runway, dilution, and liquidity. Do not assume funding or a pandemic."
+    },
+    {
+      "type": "h2",
+      "text": "Current ticker summaries"
+    },
+    {
+      "type": "p",
+      "text": "Market caps below are approximate December 22, 2026 thesis snapshots. They are not live valuations or price targets."
+    },
+    {
+      "type": "chart",
+      "kind": "bars",
+      "title": "Watchlist market caps, December 22, 2026",
+      "note": "Approximate thesis snapshots, not live prices. Every name on this list has a market cap under $1 billion. Size is not a quality ranking.",
+      "max": 250,
+      "items": [
+        { "label": "ARCT", "value": 219.05, "display": "$219.05M" },
+        { "label": "IVVD", "value": 156.69, "display": "$156.69M" },
+        { "label": "VXRT", "value": 81.81, "display": "$81.81M" },
+        { "label": "COCP", "value": 18.7, "display": "$18.70M" }
+      ]
+    },
+    {
+      "type": "columns",
+      "items": [
+        {
+          "title": "ARCT · Arcturus · $219.05M",
+          "text": "Adaptable vaccine platform: self-amplifying mRNA. KOSTAIVE is authorized for COVID-19 in Japan, the EU, and the UK. BARDA awarded up to $63.2 million for pandemic influenza in 2022. Watch federal mRNA eligibility, new pathogen-specific vaccine candidates, and manufacturing. No active MERS vaccine is established. ARCT closed at $7.84 on Dec. 23, up 3.16%. No new MERS award was established."
+        },
+        {
+          "title": "IVVD · Invivyd · $156.69M",
+          "text": "Monoclonal antibodies, with prevention and treatment potential. COVID antibody development and FDA experience. VYD2311 had positive interim Phase 3 results. No verified MERS-specific efficacy or funding. Watch clinical milestones, regulatory decisions, antibody breadth, and actual awards. EUA termination and cash burn are risks."
+        },
+        {
+          "title": "COCP · Cocrystal · $18.70M",
+          "text": "Direct antiviral platform: treat infections, not vaccinate. CDI-988 targets MERS and SARS-CoV-2. Phase 1 safety is completed. Phase 1b is for norovirus. A separate NIH influenza award is about $500,000. Watch antiviral efficacy in each indication and financing. September cash of $4.87 million signals substantial dilution and runway risk."
+        },
+        {
+          "title": "VXRT · Vaxart · $81.81M",
+          "text": "Oral vaccines across multiple indications, with a funding history. The oral COVID vaccine platform had a BARDA-backed award up to $453 million in 2024, partially terminated in 2025 and revised to a $344.8 million ceiling in 2026. Watch COVID funding restoration, influenza and norovirus development, OTC liquidity, and going-concern risk. No verified MERS candidate."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "value": "+87%",
+      "label": "COVID-19 wastewater, November to December",
+      "note": "Reported increase in COVID-19 wastewater concentrations. CDC rated COVID wastewater activity high on Dec. 18, while hospitalizations remained low. This is not an 87% rise in infections or proof of a new pandemic. Sources: [SF Chronicle / WastewaterSCAN](https://www.sfchronicle.com/health/article/covid-flu-rsv-tripledemic-22592632.php) and [CDC, Dec. 18](https://www.cdc.gov/respiratory-viruses/data/)."
+    },
+    {
+      "type": "h2",
+      "text": "Why BARDA matters"
+    },
+    {
+      "type": "p",
+      "text": "BARDA is the bridge from scientific research to emergency-ready products. Congress established it in 2006. It sits in the U.S. Department of Health and Human Services, inside the Administration for Strategic Preparedness and Response. It partners with companies to advance vaccines, therapeutics, and diagnostics through development, clinical trials, and manufacturing readiness. It can also support acquisition of emergency medical countermeasures."
+    },
+    {
+      "type": "columns",
+      "items": [
+        {
+          "title": "1. Fund development",
+          "text": "Trials, validation, and manufacturing preparation."
+        },
+        {
+          "title": "2. Demonstrate readiness",
+          "text": "Evidence, a regulatory pathway, and dependable capacity."
+        },
+        {
+          "title": "3. Procure if needed",
+          "text": "Separate purchasing decisions, contracts, and deliveries."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Small companies care because development funding can reduce the need to finance every trial privately. A procurement award could add revenue if the company delivers. A contract ceiling is not guaranteed money or profit."
+    },
+    {
+      "type": "h3",
+      "text": "The October 16, 2026 shift: prepare for the unknown"
+    },
+    {
+      "type": "p",
+      "text": "BARDA identified nine priority viruses for potential evaluation of rapid-response platforms. It aims to test whether reusable technology can adapt across different threats while exposing its limitations through proof-of-concept, preclinical, and manufacturing assessment. This was an announcement of strategy, not an award list or a ranking of pandemic probabilities."
+    },
+    {
+      "type": "callout",
+      "title": "Why an umbrella platform?",
+      "text": "Shared infrastructure can reduce duplicated investment, speed up response, and avoid betting preparedness on one pathogen. Each actual product still needs its own evidence, eligibility, and regulatory pathway."
+    },
+    {
+      "type": "h3",
+      "text": "Three different ways to participate"
+    },
+    {
+      "type": "columns",
+      "items": [
+        {
+          "title": "Vaccines",
+          "text": "Prevention. mRNA or oral platforms may support multiple separately developed candidates."
+        },
+        {
+          "title": "Antibodies",
+          "text": "Targeted prevention or treatment. Monoclonal antibodies can add a distinct product opportunity."
+        },
+        {
+          "title": "Antivirals",
+          "text": "Treatment. Direct-acting drugs can address infection. Oral delivery may improve access."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Platform breadth is not an mRNA preference",
+      "text": "HHS announced a wind-down of certain BARDA mRNA projects in 2025. Verify current solicitations, specific eligibility, and any policy reversals."
+    },
+    {
+      "type": "h2",
+      "text": "Research agenda"
+    },
+    {
+      "type": "p",
+      "text": "These items are still open. They are framed around the broader preparedness hypothesis, not a finished call."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**COVID wastewater increases since November.** Compare subsequent wastewater, test positivity, and hospitalization readings. The reported 87% rise is not a disease diagnosis.",
+        "**Reports of unexplained respiratory illnesses.** Track validated testing and public-health reports. Overlapping symptoms or negative rapid tests do not establish a novel pathogen.",
+        "**Recent stock price and volume movements.** Track daily prices, relative volume, and actual awards. ARCT closed at $7.84 on Dec. 23, up 3.16%. No new MERS award was established.",
+        "**RFK Jr.’s potential tenure under a Democratic Congress.** Congressional control does not automatically replace cabinet officials. Monitor HHS leadership, appropriations, and agency solicitations.",
+        "**The ARCT entry-price analysis.** Record the Dec. 23 reference price and the unusually wide after-hours spread. Refresh bid/ask and liquidity before any trade.",
+        "**A chronological catalyst tracker.** Log confirmed sources, affected companies, funding decisions, and disconfirming evidence. Track the Dec. 29 CDC update and the Jan. 3 Congress."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The funding reversal"
+    },
+    {
+      "type": "p",
+      "text": "Vaxart is a useful example because its existing contract history makes the policy hypothesis measurable. VXRT is the case study. The case is not a claim that funding comes back."
+    },
+    {
+      "type": "figure",
+      "value": "$115.9M",
+      "label": "25.2% reduction",
+      "note": "Reduction in authorized COVID trial funding from the prior ceiling. The contract itself was not cancelled."
+    },
+    {
+      "type": "chart",
+      "kind": "bars",
+      "title": "Authorized contract ceiling, USD millions",
+      "note": "Ceilings are maximum authorized project amounts, not additive cash or shareholder profit. Jun 2024 was the Biden administration. Late 2024 revised the ceiling. Jun 2026 was the Trump administration.",
+      "max": 500,
+      "items": [
+        { "label": "Jun 2024", "value": 453, "display": "$453.0M" },
+        { "label": "Late 2024", "value": 460.7, "display": "$460.7M" },
+        { "label": "Jun 2026", "value": 344.8, "display": "$344.8M" }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "The timeline, past to future"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Jun 13, 2024. Democratic executive and Senate; Republican House.** Project NextGen award up to $453 million, with $65.7 million initially available. Oral COVID vaccine Phase 2b trial.",
+        "**Aug 5, 2025. Republican executive and Congress.** Partial termination halted further enrollment at roughly half the planned main cohort.",
+        "**Jun 22, 2026. Republican executive and Congress.** Contract modification reduced the prior ceiling of $460.7 million to $344.8 million. Data collection and analysis continued.",
+        "**Dec 2026. Current evidence window.** COVID and flu activity, seasonal norovirus outbreaks, and MERS news. New Medigen norovirus deal.",
+        "**Jan 3, 2027. Scheduled: Democratic House and Senate.** The Republican president remains. New appropriations and oversight are possible. Funding restoration is unannounced."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why umbrella solutions matter"
+    },
+    {
+      "type": "p",
+      "text": "BARDA emphasizes the ability to reuse development and manufacturing capabilities across threats. Vaxart’s oral vaccine platform is the example in this brief: COVID-19 in Phase 2b, norovirus with Phase 2 planned in Taiwan, and influenza as a preclinical seasonal program."
+    },
+    {
+      "type": "p",
+      "text": "One platform does not mean one vaccine for all diseases. A reusable platform can shorten development, share manufacturing capacity, and reduce the cost of preparing for uncertain threats. Each candidate still needs separate clinical validation, regulatory review, and funding. No verified Vaxart MERS candidate."
+    },
+    {
+      "type": "h2",
+      "text": "Current outbreak and surveillance context"
+    },
+    {
+      "type": "table",
+      "caption": "Separate signals. Overlapping symptoms are not one new pathogen.",
+      "headers": ["Signal", "What is known", "Vaxart note"],
+      "rows": [
+        [
+          "COVID-19",
+          "CDC, Dec. 18: hospitalizations low but increasing. WastewaterSCAN concentrations reported 87% above November. High U.S. wastewater.",
+          "Phase 2b oral vaccine. Current BARDA-funded study."
+        ],
+        [
+          "Influenza",
+          "CDC, Dec. 18: seasonal flu activity elevated. Regional trends vary.",
+          "Historical $15.7 million BARDA-supported H1N1 trial completed in 2018. Preclinical seasonal candidate remains."
+        ],
+        [
+          "Norovirus",
+          "NoroSTAT Aug. 1–Dec. 4: 194 outbreaks, versus 253 last season in participating states. Within the historical middle 50%.",
+          "Dec. 15 Medigen license. Planned 2027 Phase 2 in Taiwan, privately funded, subject to approvals."
+        ],
+        [
+          "MERS",
+          "WHO, Dec. 20: exposure unresolved. No secondary cases identified among contacts completing follow-up. Three cases in China. MERS is a coronavirus, not influenza.",
+          "Platform research hypothesis only. No verified VXRT MERS candidate or award."
+        ],
+        [
+          "Mystery illness",
+          "Reports of persistent flu-like illness with negative rapid tests. Multiple known viruses can explain overlapping symptoms. Not evidence of a new pathogen. Unresolved symptoms.",
+          "No new pathogen-specific opportunity established. Track confirmed diagnoses and eligibility."
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How funding could return"
+    },
+    {
+      "type": "p",
+      "text": "This case study is a scenario analysis, not a forecast of contracts, pandemic severity, or share price."
+    },
+    {
+      "type": "columns",
+      "items": [
+        {
+          "title": "Past / verified",
+          "text": "$344.8 million revised COVID ceiling."
+        },
+        {
+          "title": "Jan 3, 2027",
+          "text": "Congress changes. Agency authority remains."
+        },
+        {
+          "title": "Future / if",
+          "text": "New appropriations, eligible scope, and award. None of that is announced."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Three illustrative routes to reversal"
+    },
+    {
+      "type": "columns",
+      "items": [
+        {
+          "title": "A. Existing COVID award expanded",
+          "text": "Congress supports preparedness. HHS/ATI agrees to amend the trial, manufacturing, or follow-up scope. A hypothetical restoration of the full $115.9 million reduction would take the ceiling back to $460.7 million. No restoration has been announced."
+        },
+        {
+          "title": "B. New, separate pandemic influenza award",
+          "text": "BARDA publishes an eligible influenza solicitation. Vaxart competes on its historical oral vaccine evidence and manufacturing plan, and a new agreement is signed. Not automatically covered by the COVID contract."
+        },
+        {
+          "title": "C. A new platform or norovirus partnership",
+          "text": "A public or private funder seeks reusable vaccine capabilities or a specific norovirus candidate. Medigen already provides a separate private route: planned Phase 2 and contingent milestones. A U.S. federal award remains hypothetical."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "What must be verified before calling it a catalyst"
+    },
+    {
+      "type": "p",
+      "text": "**Policy, then procurement, then execution.** Enacted budget or agency guidance. An eligible opportunity. Company selection and a signed award or modification. Obligated funds and payment milestones. Clinical results and viable manufacturing."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "No-reversal scenario",
+      "text": "Divided government, incompatible program scope, negative trial results, or another supplier wins. Vaxart reported $65.5 million cash and short-term investments at Sept. 30, with runway into Q2 2027 and substantial going-concern doubt. Funding ceilings are not profit. Dilution and OTC liquidity remain material risks."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Read this as research, not a trade",
+      "text": "Research summary only. No prediction of an outbreak, and no recommendation to buy. Biotech investing can result in total loss. The original MERS thesis and its earlier brief remain unchanged."
+    }
+  ]
+}

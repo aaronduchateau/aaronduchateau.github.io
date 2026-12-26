@@ -78,6 +78,73 @@ function Bars({ items, max }: { items: BlogChartItem[]; max?: number }) {
   );
 }
 
+function Line({ items, max }: { items: BlogChartItem[]; max?: number }) {
+  const values = items.map((item) => item.value ?? 0);
+  const peak = max ?? Math.max(...values, 1);
+  const width = 640;
+  const height = 240;
+  const padL = 46;
+  const padR = 46;
+  const padT = 28;
+  const padB = 42;
+  const innerW = width - padL - padR;
+  const innerH = height - padT - padB;
+  const points = items.map((item, index) => {
+    const x = padL + (items.length === 1 ? innerW / 2 : (index / (items.length - 1)) * innerW);
+    const y = padT + innerH - ((item.value ?? 0) / peak) * innerH;
+    return { x, y, item };
+  });
+  const path = points.map((point) => `${point.x},${point.y}`).join(" ");
+  const label = items
+    .map((item) => `${item.label} ${item.display ?? item.value ?? 0}`)
+    .join(", ");
+
+  return (
+    <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={label} className="h-auto w-full">
+      <line
+        x1={padL}
+        y1={padT + innerH}
+        x2={padL + innerW}
+        y2={padT + innerH}
+        stroke="rgb(var(--surface-500))"
+        strokeWidth="1"
+      />
+      <polyline
+        fill="none"
+        stroke="rgb(var(--accent-400))"
+        strokeWidth="3"
+        strokeLinejoin="round"
+        strokeLinecap="round"
+        points={path}
+      />
+      {points.map((point) => (
+        <g key={point.item.label}>
+          <circle cx={point.x} cy={point.y} r="5" fill="rgb(var(--accent-400))" />
+          <text
+            x={point.x}
+            y={point.y - 12}
+            textAnchor="middle"
+            fill="rgb(var(--surface-100))"
+            fontSize="13"
+            fontWeight="600"
+          >
+            {point.item.display ?? String(point.item.value ?? 0)}
+          </text>
+          <text
+            x={point.x}
+            y={height - 14}
+            textAnchor="middle"
+            fill="rgb(var(--surface-300))"
+            fontSize="12"
+          >
+            {point.item.label}
+          </text>
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 function Split({ items }: { items: BlogChartItem[] }) {
   const names = items[0]?.parts?.map((part) => part.label) ?? [];
   return (
@@ -215,6 +282,7 @@ export function BlogChart({
   return (
     <ChartFrame title={title} note={note}>
       {kind === "bars" ? <Bars items={items} max={max} /> : null}
+      {kind === "line" ? <Line items={items} max={max} /> : null}
       {kind === "split" ? <Split items={items} /> : null}
       {kind === "stack" ? <Stack items={items} /> : null}
       {kind === "donut" ? <Donut items={items} /> : null}

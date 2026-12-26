@@ -1,6 +1,7 @@
 import raw from "../../public/blog/posts.json";
 import aiDoc from "../../public/blog/documents/ai-infrastructure-misallocation.json";
 import emDoc from "../../public/blog/documents/emerging-markets-rotation.json";
+import pandemicDoc from "../../public/blog/documents/finding-the-next-moderna.json";
 import type { BlogBlock, BlogChartKind } from "@/data/blogBlocks";
 import { BLOG_PATH } from "@/lib/routes";
 
@@ -17,11 +18,13 @@ import { BLOG_PATH } from "@/lib/routes";
  * source is not a YouTube id). `videoPoster` is the still shown before playback.
  * Author name, date, and author portrait render on every post.
  * A thesis ends with the shared human / entertainment note.
+ * `pdfSrc` is optional. When set, the post offers that PDF as a download at the bottom.
  */
 
 const documents: Record<string, { blocks: unknown[] }> = {
   "ai-infrastructure-misallocation": aiDoc as { blocks: unknown[] },
   "emerging-markets-rotation": emDoc as { blocks: unknown[] },
+  "finding-the-next-moderna": pandemicDoc as { blocks: unknown[] },
 };
 
 export type BlogAuthor = {
@@ -62,6 +65,8 @@ export type BlogPost = {
   thesis: boolean;
   /** Large quote shown under the video and above the article. */
   pullQuote: string | null;
+  /** Optional note shown at the top of the post, under the byline. */
+  disclaimer: string | null;
   /** Optional links shown under a small "References and Resources" label. */
   references: BlogReference[];
   /** YouTube video id, when the post’s main media is a video. */
@@ -69,6 +74,8 @@ export type BlogPost = {
   /** Direct video file, when the source is not a YouTube id. */
   videoSrc: string | null;
   videoPoster: string | null;
+  /** Site path to a PDF the reader can download at the bottom of the post. */
+  pdfSrc: string | null;
 };
 
 type RawFile = {
@@ -82,6 +89,7 @@ type RawFile = {
     document?: string | null;
     thesis?: boolean;
     pullQuote?: string | null;
+    disclaimer?: string | null;
     titleImage?: string | null;
     titleImageAlt?: string;
     titleImageWidth?: number;
@@ -91,13 +99,14 @@ type RawFile = {
     youtubeId?: string | null;
     videoSrc?: string | null;
     videoPoster?: string | null;
+    pdfSrc?: string | null;
   }>;
 };
 
 const YOUTUBE_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const CHART_KINDS = new Set<BlogChartKind>(["bars", "split", "stack", "donut"]);
+const CHART_KINDS = new Set<BlogChartKind>(["bars", "line", "split", "stack", "donut"]);
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 function assert(condition: unknown, message: string): asserts condition {
@@ -254,7 +263,13 @@ function loadBlog(file: RawFile): { author: BlogAuthor; posts: BlogPost[] } {
     }
     assert(!(youtubeId && videoSrc), `${where} cannot set both youtubeId and videoSrc`);
 
+    const pdfSrc = post.pdfSrc?.trim() ? post.pdfSrc.trim() : null;
+    if (pdfSrc) {
+      assert(pdfSrc.startsWith("/blog/") && pdfSrc.endsWith(".pdf"), `${where} pdfSrc must be a /blog/ PDF path`);
+    }
+
     const pullQuote = post.pullQuote?.trim() ? post.pullQuote.trim() : null;
+    const disclaimer = post.disclaimer?.trim() ? post.disclaimer.trim() : null;
 
     const references = (post.references ?? []).map((item, refIndex) => {
       const label = item.label?.trim() ?? "";
@@ -282,10 +297,12 @@ function loadBlog(file: RawFile): { author: BlogAuthor; posts: BlogPost[] } {
       blocks,
       thesis: post.thesis === true,
       pullQuote,
+      disclaimer,
       references,
       youtubeId,
       videoSrc,
       videoPoster,
+      pdfSrc,
     } satisfies BlogPost;
   });
 

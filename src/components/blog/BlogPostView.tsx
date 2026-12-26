@@ -6,6 +6,7 @@ import { BlogCategoryNav } from "@/components/blog/BlogCategoryNav";
 import { BlogBody } from "@/components/blog/BlogBody";
 import { BlogByline } from "@/components/blog/BlogByline";
 import { BlogChrome } from "@/components/blog/BlogChrome";
+import { BlogCallout } from "@/components/blog/BlogCallout";
 import { BlogThesisNote } from "@/components/blog/BlogThesisNote";
 import { formatBlogCategory, type BlogPost } from "@/data/blog";
 import { BLOG_PATH } from "@/lib/routes";
@@ -40,6 +41,11 @@ export function BlogPostView({ post }: { post: BlogPost }) {
           <div className="mt-5">
             <BlogByline date={post.date} />
           </div>
+          {post.disclaimer ? (
+            <div className="mt-8">
+              <BlogCallout title="Not financial advice" text={post.disclaimer} tone="warning" />
+            </div>
+          ) : null}
           {post.youtubeId ? (
             <div className="theme-radius-media mt-8 overflow-hidden bg-black">
               <iframe
@@ -86,6 +92,17 @@ export function BlogPostView({ post }: { post: BlogPost }) {
             </section>
           ) : null}
           {post.thesis ? <BlogThesisNote /> : null}
+          {post.pdfSrc ? (
+            <p className="mt-10">
+              <a
+                href={post.pdfSrc}
+                download
+                className="text-accent-400 underline decoration-accent-400/40 underline-offset-2 hover:text-white"
+              >
+                Download the PDF
+              </a>
+            </p>
+          ) : null}
           <BlogCategoryNav post={post} />
         </div>
       </article>

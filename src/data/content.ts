@@ -2058,6 +2058,17 @@ Why—in product/engineering terms (constraints, consistency, platform limits). 
 
 # Decision log
 
+## 2026-12-26 — Blog theses can draw a line chart and offer the source PDF
+
+### Category
+Feature
+
+### Decision
+**Shipped:** Structured blog documents can use a \`line\` chart in the shared chart component, alongside bars, split, stack, and donut. A post may set \`pdfSrc\` to a file under \`/blog/\`. The HTML article is the page. The PDF is a download at the bottom, after the thesis note.
+
+### Reason
+A research brief can carry a price path and a printable original. Charts stay data in the shared blog components, so a theme change still restyles them. A PDF viewer under the header would replace the article with a second document chrome.
+
 ## 2026-11-22 — \`/\` renders the portfolio
 
 ### Category

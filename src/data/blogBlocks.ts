@@ -1,6 +1,6 @@
 /** Structured pieces a thesis can place between paragraphs. Charts and callouts stay data, not pasted HTML. */
 
-export type BlogChartKind = "bars" | "split" | "stack" | "donut";
+export type BlogChartKind = "bars" | "line" | "split" | "stack" | "donut";
 
 export type BlogChartPart = {
   label: string;
